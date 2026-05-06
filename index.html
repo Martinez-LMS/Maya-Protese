@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAYA DENTAL CENTER | Próteses Dentárias</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo-link">
+                <img src="LOgo_transpa_BRANCO.png.png" alt="MAYA DENTAL CENTER" class="logo">
+            </a>
+            <button class="nav-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu">
+                <button class="nav-close" aria-label="Fechar menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+                <ul class="nav-menu-list">
+                    <li><a href="#laboratorio">Laboratório</a></li>
+                    <li><a href="#usinagem" data-open-setor="usinagem">Central de Usinagem</a></li>
+                    <li><a href="#cadcenter" data-open-setor="cad">CAD Center</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                </ul>
+                <div class="nav-menu-cta">
+                    <a href="https://wa.me/5541999900867" class="btn btn-nav" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Agendamento
+                    </a>
+                </div>
+            </div>
+            <a href="https://wa.me/5541999900867" class="btn btn-nav btn-nav-desktop" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Agendamento
+            </a>
+        </nav>
+        <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>MAYA DENTAL CENTER</h1>
+                <p class="hero-subtitle">Dentistas e laboratórios de todo o Brasil.</p>
+                <div class="hero-setores">
+                    <a href="#laboratorio" class="hero-setor-btn">Laboratório de Próteses</a>
+                    <a href="#usinagem" class="hero-setor-btn">Central de Usinagem</a>
+                    <a href="#cadcenter" class="hero-setor-btn">Planejamento Digital</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section id="laboratorio" class="setor-section">
+            <div class="container">
+                <div class="setor-header">
+                    <span class="setor-badge">Setor Principal</span>
+                    <h2 class="section-title fade-in">Laboratório de Próteses</h2>
+                    <p class="section-subtitle fade-in">Fornecemos próteses dentárias de alta precisão diretamente para dentistas. Materiais de primeira linha, tecnologia avançada e atendimento personalizado.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <div class="container">
+                <h2 class="section-title fade-in">Tecnologia e Qualidade</h2>
+                <p class="section-subtitle fade-in">Utilizamos materiais de primeira linha e equipamentos de última geração. Tecnologia, cuidado e confiança em cada detalhe do nosso trabalho.</p>
+                <div class="galeria-grid fade-in">
+                    <div class="galeria-item">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(2).jpeg" alt="Catálogo de Serviços - MAYA DENTAL CENTER">
+                        <span class="galeria-label">Catálogo de Serviços</span>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(1).jpeg" alt="Resinas - MAYA DENTAL CENTER">
+                        <span class="galeria-label">Resinas</span>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(3).jpeg" alt="Componentes - MAYA DENTAL CENTER">
+                        <span class="galeria-label">Componentes</span>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18.jpeg" alt="Zircônia - MAYA DENTAL CENTER">
+                        <span class="galeria-label">Zircônia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trabalhos" class="trabalhos">
+            <div class="container">
+                <h2 class="section-title fade-in">Nossos Trabalhos</h2>
+                <p class="section-subtitle fade-in">Conheça alguns dos nossos trabalhos em prótese dentária.</p>
+                <div class="trabalhos-grid fade-in">
+                    <div class="trabalho-item" data-title="Prótese Dentária" data-desc="Trabalhamos com próteses dentárias de alta precisão, utilizando materiais de primeira linha. Nossas próteses são confeccionadas com tecnologia avançada para garantir conforto, durabilidade e um resultado natural." data-img="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(2).jpeg">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(2).jpeg" alt="Trabalho - Prótese">
+                        <span class="trabalho-label">Prótese Dentária</span>
+                    </div>
+                    <div class="trabalho-item" data-title="Resinas" data-desc="Utilizamos resinas de alta qualidade para restaurações estéticas e funcionais. Materiais que combinam resistência e naturalidade para resultados duradouros." data-img="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(1).jpeg">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(1).jpeg" alt="Trabalho - Resinas">
+                        <span class="trabalho-label">Resinas</span>
+                    </div>
+                    <div class="trabalho-item" data-title="Componentes" data-desc="Componentes de implantes e próteses de precisão. Trabalhamos com as melhores marcas do mercado para garantir fixação estável e resultados superiores." data-img="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(3).jpeg">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18%20(3).jpeg" alt="Trabalho - Componentes">
+                        <span class="trabalho-label">Componentes</span>
+                    </div>
+                    <div class="trabalho-item" data-title="Zircônia" data-desc="Próteses em zircônia de alta resistência e estética. Material que combina durabilidade, biocompatibilidade e aparência natural para coroas e próteses." data-img="WhatsApp%20Image%202026-03-04%20at%2014.09.18.jpeg">
+                        <img src="WhatsApp%20Image%202026-03-04%20at%2014.09.18.jpeg" alt="Trabalho - Zircônia">
+                        <span class="trabalho-label">Zircônia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="servicos">
+            <div class="container">
+                <div class="servicos-header fade-in">
+                    <h2 class="section-title">Nossos Serviços</h2>
+                    <p class="section-subtitle">Soluções completas em prótese dentária para recuperar a função e a estética do seu sorriso.</p>
+                </div>
+                <div class="carousel-wrapper fade-in">
+                    <button class="carousel-btn carousel-prev" aria-label="Anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <div class="carousel-container">
+                        <div class="carousel-track">
+                            <article class="servico-card" data-title="Prótese Total" data-desc="A prótese total substitui todos os dentes da arcada superior ou inferior, devolvendo a função mastigatória e a estética do sorriso. Utilizamos materiais de alta qualidade e técnicas modernas para garantir conforto, adaptação e naturalidade. Ideal para quem busca recuperar a capacidade de mastigar e falar com segurança.">
+                                <div class="servico-card-inner">
+                                    <div class="servico-icon">◆</div>
+                                    <h3>Prótese Total</h3>
+                                    <p>Substituição completa dos dentes superiores ou inferiores com conforto e naturalidade.</p>
+                                </div>
+                            </article>
+                            <article class="servico-card" data-title="Prótese Parcial" data-desc="A prótese parcial restaura apenas os dentes perdidos, preservando os dentes naturais saudáveis. É uma solução removível que se encaixa perfeitamente na arcada, mantendo a função mastigatória e a estética. Indicada quando ainda existem dentes em bom estado que podem ser aproveitados.">
+                                <div class="servico-card-inner">
+                                    <div class="servico-icon">◆</div>
+                                    <h3>Prótese Parcial</h3>
+                                    <p>Restauração de dentes perdidos mantendo os dentes naturais saudáveis.</p>
+                                </div>
+                            </article>
+                            <article class="servico-card" data-title="Prótese sobre Implante" data-desc="A prótese sobre implante oferece fixação estável e segura através de implantes dentários. É a solução mais duradoura e confortável, pois não depende de suporte nos dentes vizinhos. Proporciona sensação natural e máxima durabilidade, ideal para quem busca um resultado definitivo.">
+                                <div class="servico-card-inner">
+                                    <div class="servico-icon">◆</div>
+                                    <h3>Prótese sobre Implante</h3>
+                                    <p>Fixação estável e segura com implantes para máxima durabilidade.</p>
+                                </div>
+                            </article>
+                            <article class="servico-card" data-title="Coronas e Pontes" data-desc="Coronas e pontes são restaurações fixas que recuperam dentes danificados ou substituem dentes perdidos. Utilizamos materiais de alta qualidade como zircônia e cerâmica para resultados estéticos e funcionais. Cada trabalho é personalizado para o seu caso.">
+                                <div class="servico-card-inner">
+                                    <div class="servico-icon">◆</div>
+                                    <h3>Coronas e Pontes</h3>
+                                    <p>Restaurações unitárias ou múltiplas com materiais de alta qualidade.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <button class="carousel-btn carousel-next" aria-label="Próximo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+                <div class="carousel-dots"></div>
+            </div>
+        </section>
+
+        
+        <section id="cadcenter" class="setor-section setor-cadcenter">
+            <div class="container setor-cadcenter-page">
+                <div class="setor-header setor-header--cad">
+                    <span class="setor-badge">Planejamento Digital</span>
+                    <h2 class="section-title section-title--cad fade-in">CAD Center</h2>
+                    <p class="section-subtitle fade-in setor-cad-lead">Planejamento 3D e modelagem digital. Galeria abaixo; abra o card para serviços e detalhes completos.</p>
+                </div>
+                <div class="setor-bloco-solo fade-in">
+                    <button type="button" class="setor-setores-card setor-setores-card--solo" data-setor-modal="cad" aria-haspopup="dialog">
+                        <span class="setor-setores-card-img">
+                            <img src="Cad%20center/Cad%20center.jpeg" alt="" loading="lazy">
+                        </span>
+                        <span class="setor-setores-card-body">
+                            <span class="setor-setores-card-badge">Planejamento digital</span>
+                            <span class="setor-setores-card-title">CAD Center</span>
+                            <span class="setor-setores-card-teaser">Planejamento e modelagem 3D com fluxo 100% digital.</span>
+                            <span class="setor-setores-card-cta">Ver mais</span>
+                        </span>
+                    </button>
+                    <div id="cadcenterInlineGallery" class="cadcenter-inline-gallery" aria-label="Galeria CAD Center">
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59.jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59%20(2).jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59%20(1).jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08.jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.58.jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(3).jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(2).jpeg" alt="CAD Center"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(1).jpeg" alt="CAD Center"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="usinagem" class="setor-section setor-usinagem setor-cadcenter">
+            <div class="container setor-cadcenter-page">
+                <div class="setor-header setor-header--cad">
+                    <span class="setor-badge">CAD/CAM</span>
+                    <h2 class="section-title section-title--cad fade-in">Central de Usinagem</h2>
+                    <p class="section-subtitle fade-in setor-cad-lead">Operamos a partir do recebimento de arquivos STL, com fluxo integrado ao planejamento CAD. Galeria abaixo; abra o card para detalhes completos.</p>
+                </div>
+                <div class="setor-bloco-solo fade-in">
+                    <button type="button" class="setor-setores-card setor-setores-card--solo" data-setor-modal="usinagem" aria-haspopup="dialog">
+                        <span class="setor-setores-card-img">
+                            <img src="Centro%20usinagem/capa.jpeg" alt="" loading="lazy">
+                        </span>
+                        <span class="setor-setores-card-body">
+                            <span class="setor-setores-card-badge">CAD/CAM</span>
+                            <span class="setor-setores-card-title">Central de Usinagem</span>
+                            <span class="setor-setores-card-teaser">Arquivos digitais em STL e fresagem com preservação da anatomia definida em CAD.</span>
+                            <span class="setor-setores-card-cta">Ver mais</span>
+                        </span>
+                    </button>
+                    <div id="usinagemInlineGallery" class="cadcenter-inline-gallery" aria-label="Galeria Central de Usinagem">
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.25%20(1).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.25.jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(1).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(2).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(3).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(4).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(5).jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27.jpeg" alt="Central de Usinagem"></div>
+                        <div class="cadcenter-gallery-cell"><img src="Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.28.jpeg" alt="Central de Usinagem"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="container">
+                <div class="sobre-content">
+                    <div class="sobre-text fade-in">
+                        <h2 class="section-title">Sobre o MAYA</h2>
+                        <p>O MAYA Dental Center é um centro especializado em soluções odontológicas digitais que integra três setores estratégicos: Laboratório de Próteses, Central de Usinagem e CadCenter.</p>
+                        <p>Cada setor foi estruturado para atender diferentes demandas do fluxo odontológico moderno. O Laboratório de Próteses trabalha diretamente com dentistas na produção de restaurações e reabilitações com alto padrão de estética, precisão e previsibilidade clínica.</p>
+                        <p>A Central de Usinagem opera a partir do recebimento de arquivos STL em fluxo integrado ao planejamento CAD, com fresagem que preserva anatomia, pontos de contato e oclusão, prazo de até 48 horas úteis para envios até 12h, e materiais que incluem cera, resinas PMMA e híbridas, zircônia e polímeros.</p>
+                        <p>Já o CadCenter é voltado à terceirização de desenho digital, realizando o planejamento e a modelagem das peças a partir de escaneamentos recebidos de scanners intraorais ou de bancada, atendendo tanto dentistas quanto laboratórios que desejam otimizar seu fluxo digital.</p>
+                        <p>Mais do que setores independentes, o MAYA funciona como um ecossistema integrado, onde tecnologia, conhecimento técnico e processos digitais trabalham juntos para oferecer soluções completas.</p>
+                        <p>Localizado em Colombo – PR, na região metropolitana de Curitiba, o MAYA Dental Center atua com equipamentos de alta tecnologia, materiais certificados e uma equipe comprometida com precisão, previsibilidade e excelência técnica, atendendo dentistas e laboratórios em todo o Brasil por meio do fluxo digital e envio de trabalhos.</p>
+                        <div class="sobre-diferenciais">
+                            <span class="diferencial-item">Laboratório de Próteses</span>
+                            <span class="diferencial-item">Central de Usinagem</span>
+                            <span class="diferencial-item">Planejamento Digital</span>
+                            <span class="diferencial-item">Colombo - PR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2 class="section-title fade-in">Entre em Contato</h2>
+                <p class="section-subtitle fade-in">Estamos prontos para atender você pelo WhatsApp ou e-mail.</p>
+                <div class="contato-grid fade-in">
+                    <div class="contato-info">
+                        <div class="contato-item">
+                            <span class="contato-label">WhatsApp</span>
+                            <a href="tel:+5541999900867">(41) 99990-0867</a>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contato-label">E-mail</span>
+                            <a href="mailto:mayadentalcentercwb@gmail.com">mayadentalcentercwb@gmail.com</a>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contato-label">E-mail</span>
+                            <a href="mailto:mayadentalcenterstl@gmail.com">mayadentalcenterstl@gmail.com</a>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contato-label">Horário</span>
+                            <span>Segunda a Sexta: 09:00 às 12:00 e 14:00 às 18:00</span>
+                        </div>
+                    </div>
+                    <div class="contato-cta">
+                        <a href="https://wa.me/5541999900867" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            WhatsApp
+                        </a>
+                        <a href="https://www.instagram.com/mayadentalcenter/" class="btn btn-instagram" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="localizacao" class="localizacao">
+            <div class="container">
+                <h2 class="section-title fade-in">Nossa Localização</h2>
+                <p class="section-subtitle fade-in">Rua Quintino Bocaiúva, 308, Sala 02 - Campo Pequeno, Colombo - PR. Fácil acesso e estacionamento nas proximidades.</p>
+                <div class="mapa-wrapper fade-in">
+                    <iframe src="https://maps.google.com/maps?q=Rua+Quintino+Bocai%C3%BAva+308+Campo+Pequeno+Colombo+PR&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="MAYA DENTAL CENTER"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <img src="LOgo_transpa_BRANCO.png.png" alt="MAYA DENTAL CENTER" class="footer-logo">
+            <p class="footer-text">© 2025 MAYA DENTAL CENTER. Todos os direitos reservados.</p>
+            <p class="footer-text">Colombo - PR | Próteses dentárias de alta precisão</p>
+        </div>
+    </footer>
+
+    <div class="servico-modal" id="servicoModal" aria-hidden="true">
+        <div class="servico-modal-overlay"></div>
+        <div class="servico-modal-content">
+            <button class="servico-modal-close" aria-label="Fechar">&times;</button>
+            <div class="servico-modal-body">
+                <h3 class="servico-modal-title"></h3>
+                <p class="servico-modal-desc"></p>
+                <a href="https://wa.me/5541999900867" class="btn btn-servico-cta" target="_blank" rel="noopener" id="servicoModalCta"></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="setor-setores-modal" id="setorSetoresModal" aria-hidden="true">
+        <div class="setor-setores-modal-overlay"></div>
+        <div class="setor-setores-modal-content" id="setorSetoresModalPanel" role="dialog" aria-modal="true" aria-labelledby="setorSetoresModalTitle">
+            <button type="button" class="setor-setores-modal-close" aria-label="Fechar">&times;</button>
+            <div class="setor-setores-modal-body">
+                <h3 class="setor-setores-modal-title" id="setorSetoresModalTitle"></h3>
+                <div class="setor-setores-modal-gallery" id="setorSetoresModalGallery" hidden></div>
+                <div class="setor-setores-modal-html" id="setorSetoresModalHtml"></div>
+                <a href="https://wa.me/5541999900867" class="btn btn-servico-cta setor-setores-modal-wa" target="_blank" rel="noopener" id="setorSetoresModalWa">Fale conosco no WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trabalho-modal" id="trabalhoModal" aria-hidden="true">
+        <div class="trabalho-modal-overlay"></div>
+        <div class="trabalho-modal-content">
+            <button class="trabalho-modal-close" aria-label="Fechar">&times;</button>
+            <div class="trabalho-modal-body">
+                <img class="trabalho-modal-img" src="" alt="">
+                <div class="trabalho-modal-info">
+                    <h3 class="trabalho-modal-title"></h3>
+                    <p class="trabalho-modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5541999900867" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script>
+        const header = document.querySelector('.header');
+        window.addEventListener('scroll', () => {
+            header?.classList.toggle('scrolled', window.scrollY > 50);
+        }, { passive: true });
+
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        const navOverlay = document.querySelector('.nav-overlay');
+        function closeMenu() {
+            navMenu.classList.remove('active');
+            navToggle.classList.remove('active');
+            navOverlay.classList.remove('active');
+        }
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            navToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+        });
+        const navClose = document.querySelector('.nav-close');
+        if (navClose) navClose.addEventListener('click', closeMenu);
+        navOverlay.addEventListener('click', closeMenu);
+        document.querySelectorAll('.nav-menu-list a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+        document.querySelector('.nav-menu-cta a')?.addEventListener('click', closeMenu);
+
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .scale-in').forEach(el => observer.observe(el));
+
+        const sections = ['laboratorio', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'sobre', 'contato', 'localizacao'];
+        const navLinks = document.querySelectorAll('.nav-menu-list a[href^="#"]');
+        function updateActiveNav() {
+            const offset = 200;
+            let current = null;
+            for (const id of sections) {
+                const el = document.getElementById(id);
+                if (!el) continue;
+                const top = el.getBoundingClientRect().top;
+                if (top <= offset) current = id;
+            }
+            let activeId = current === 'contato' ? 'localizacao' : current;
+            if (['galeria', 'trabalhos', 'servicos'].includes(current)) activeId = 'laboratorio';
+            navLinks.forEach(link => {
+                link.classList.toggle('active', activeId && link.getAttribute('href') === '#' + activeId);
+            });
+        }
+        const scrollNav = () => { requestAnimationFrame(updateActiveNav); };
+        window.addEventListener('scroll', scrollNav, { passive: true });
+        updateActiveNav();
+
+        const carouselTrack = document.querySelector('.carousel-track');
+        const carouselContainer = document.querySelector('.carousel-container');
+        const cards = document.querySelectorAll('.servico-card');
+        const prevBtn = document.querySelector('.carousel-prev');
+        const nextBtn = document.querySelector('.carousel-next');
+        const dotsContainer = document.querySelector('.carousel-dots');
+        const totalCards = cards.length;
+        let currentIndex = 0;
+
+        function getVisibleCards() {
+            const w = window.innerWidth;
+            if (w < 600) return 1;
+            if (w < 900) return 2;
+            return 3;
+        }
+
+        function updateCarousel() {
+            if (!carouselTrack || !carouselContainer || cards.length === 0) return;
+            const visible = getVisibleCards();
+            const maxIndex = Math.max(0, totalCards - visible);
+            currentIndex = Math.min(currentIndex, maxIndex);
+            const gap = 16;
+            const containerWidth = carouselContainer.offsetWidth;
+            const slideWidth = (containerWidth - gap * (visible - 1)) / visible + gap;
+            carouselTrack.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+            document.querySelectorAll('.carousel-dot').forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentIndex);
+            });
+        }
+
+        const totalDots = Math.max(1, totalCards - getVisibleCards() + 1);
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < totalDots; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', `Ir para slide ${i + 1}`);
+            dot.addEventListener('click', () => {
+                currentIndex = i;
+                updateCarousel();
+            });
+            dotsContainer.appendChild(dot);
+        }
+
+        if (prevBtn) prevBtn.addEventListener('click', () => {
+            const maxIndex = Math.max(0, totalCards - getVisibleCards());
+            currentIndex = Math.max(0, currentIndex - 1);
+            updateCarousel();
+        });
+
+        if (nextBtn) nextBtn.addEventListener('click', () => {
+            const maxIndex = Math.max(0, totalCards - getVisibleCards());
+            currentIndex = Math.min(maxIndex, currentIndex + 1);
+            updateCarousel();
+        });
+
+        if (carouselTrack) {
+            let touchStartX = 0;
+            carouselContainer.addEventListener('touchstart', (e) => { touchStartX = e.touches[0].clientX; });
+            carouselContainer.addEventListener('touchend', (e) => {
+                const diff = touchStartX - e.changedTouches[0].clientX;
+                if (Math.abs(diff) > 50) {
+                    const maxIndex = Math.max(0, totalCards - getVisibleCards());
+                    if (diff > 0) currentIndex = Math.min(maxIndex, currentIndex + 1);
+                    else currentIndex = Math.max(0, currentIndex - 1);
+                    updateCarousel();
+                }
+            });
+        }
+
+        window.addEventListener('resize', updateCarousel);
+        requestAnimationFrame(() => updateCarousel());
+        setTimeout(updateCarousel, 300);
+
+        const trabalhoModal = document.getElementById('trabalhoModal');
+        const trabalhoItems = document.querySelectorAll('.trabalho-item');
+        const modalImg = document.querySelector('.trabalho-modal-img');
+        const modalTitle = document.querySelector('.trabalho-modal-title');
+        const modalDesc = document.querySelector('.trabalho-modal-desc');
+        const modalClose = document.querySelector('.trabalho-modal-close');
+        const modalOverlay = document.querySelector('.trabalho-modal-overlay');
+
+        function openTrabalhoModal(item) {
+            const title = item.dataset.title || '';
+            const desc = item.dataset.desc || '';
+            const img = item.dataset.img || '';
+            modalImg.src = img;
+            modalImg.alt = title;
+            modalTitle.textContent = title;
+            modalDesc.textContent = desc;
+            trabalhoModal.classList.add('active');
+            trabalhoModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeTrabalhoModal() {
+            trabalhoModal.classList.remove('active');
+            trabalhoModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        trabalhoItems.forEach(item => {
+            item.style.cursor = 'pointer';
+            item.addEventListener('click', () => openTrabalhoModal(item));
+        });
+
+        if (modalClose) modalClose.addEventListener('click', closeTrabalhoModal);
+        if (modalOverlay) modalOverlay.addEventListener('click', closeTrabalhoModal);
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeTrabalhoModal(); });
+
+        const servicoModal = document.getElementById('servicoModal');
+        const servicoCards = document.querySelectorAll('.servico-card');
+        const servicoModalTitle = document.querySelector('.servico-modal-title');
+        const servicoModalDesc = document.querySelector('.servico-modal-desc');
+        const servicoModalCta = document.getElementById('servicoModalCta');
+        const servicoModalClose = document.querySelector('.servico-modal-close');
+        const servicoModalOverlay = document.querySelector('.servico-modal-overlay');
+
+        function openServicoModal(card) {
+            const title = card.dataset.title || '';
+            const desc = card.dataset.desc || '';
+            servicoModalTitle.textContent = title;
+            servicoModalDesc.textContent = desc;
+            if (servicoModalCta) {
+                servicoModalCta.textContent = 'Venha fazer sua ' + title;
+                servicoModalCta.href = 'https://wa.me/5541999900867?text=' + encodeURIComponent('Olá! Gostaria de agendar uma avaliação para ' + title + '.');
+            }
+            servicoModal.classList.add('active');
+            servicoModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeServicoModal() {
+            servicoModal.classList.remove('active');
+            servicoModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        servicoCards.forEach(card => {
+            card.addEventListener('click', () => openServicoModal(card));
+        });
+
+        if (servicoModalClose) servicoModalClose.addEventListener('click', closeServicoModal);
+        if (servicoModalOverlay) servicoModalOverlay.addEventListener('click', closeServicoModal);
+
+        const setoresModal = document.getElementById('setorSetoresModal');
+        const setoresModalPanel = document.getElementById('setorSetoresModalPanel');
+        const setoresModalTitle = document.getElementById('setorSetoresModalTitle');
+        const setoresModalHtml = document.getElementById('setorSetoresModalHtml');
+        const setoresModalGallery = document.getElementById('setorSetoresModalGallery');
+        const setoresModalClose = document.querySelector('.setor-setores-modal-close');
+        const setoresModalOverlay = document.querySelector('.setor-setores-modal-overlay');
+        const setoresModalWa = document.getElementById('setorSetoresModalWa');
+        const cadModalGalleryImages = [
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59.jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59%20(2).jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.59%20(1).jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08.jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-30%20at%2019.51.58.jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(3).jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(2).jpeg', alt: 'CAD Center' },
+            { primary: 'Cad%20center/WhatsApp%20Image%202026-03-28%20at%2016.26.08%20(1).jpeg', alt: 'CAD Center' }
+        ];
+        const usinagemModalGalleryImages = [
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.25%20(1).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.25.jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(1).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(2).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(3).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(4).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27%20(5).jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.27.jpeg', alt: 'Central de Usinagem' },
+            { primary: 'Centro%20usinagem/WhatsApp%20Image%202026-05-04%20at%2018.52.28.jpeg', alt: 'Central de Usinagem' }
+        ];
+        const setoresModalContent = {
+            cad: {
+                title: 'CAD Center',
+                waText: 'Olá! Gostaria de informações sobre o CAD Center / planejamento digital.',
+                html: '<p>O setor CAD Center do Maya Dental Center é responsável por transformar ideias clínicas em projetos digitais altamente precisos.</p><p>Através de softwares avançados de planejamento e modelagem 3D, realizamos o desenho de estruturas protéticas com foco em adaptação, estética e funcionalidade, garantindo previsibilidade em todas as etapas do processo.</p><p>Trabalhamos com fluxo 100% digital, integrando escaneamentos intraorais e laboratoriais para desenvolver soluções personalizadas para cada caso, desde elementos unitários até protocolos completos.</p><p>Nosso compromisso é unir tecnologia, experiência técnica e comunicação eficiente com o cirurgião-dentista, assegurando resultados consistentes e alinhados às expectativas clínicas.</p><h4>Tipos de trabalhos – CAD Center</h4><ul><li>Núcleo</li><li>Casquete</li><li>Coping</li><li>Coping sobre implante</li><li>Coroa anatômica</li><li>Coroa sobre implante</li><li>Prótese fixa</li><li>Prótese fixa sobre implante</li><li>Facetas</li><li>Inlay / Onlay</li><li>Provisório tipo “casca de ovo”</li><li>Placa miorrelaxante</li><li>Enceramento diagnóstico</li><li>Modelos para impressão 3D</li><li>Barra protocolo</li><li>Estrutura para protocolo</li><li>Protocolo dentogengival</li></ul>'
+            },
+            usinagem: {
+                title: 'Central de Usinagem',
+                waText: 'Olá! Gostaria de informações sobre a Central de Usinagem / terceirização CAD/CAM.',
+                html: '<p>O centro de usinagem do Maya Dental Center opera a partir do recebimento de arquivos digitais em formato STL, garantindo um fluxo totalmente integrado ao planejamento CAD.</p><p>Realizamos a fresagem com extremo cuidado na preservação da anatomia original, respeitando pontos de contato, ajustes oclusais e toda a morfologia previamente definida, proporcionando maior previsibilidade clínica e adaptação precisa.</p><p>Trabalhamos com prazo de entrega de 48 horas úteis, contadas a partir do recebimento dos arquivos, para envios realizados até às 12h (meio-dia).</p><p>Utilizamos uma ampla variedade de materiais, incluindo blocos de cera, resinas PMMA e Hibridas, zircônia e polímeros, disponíveis em diferentes cores e alturas, atendendo às mais diversas necessidades protéticas.</p><h4>Observações</h4><ul><li>As alturas dos blocos variam de acordo com o material e a cor selecionada. Nem todas as tonalidades estão disponíveis em todas as espessuras, podendo haver limitações conforme o sistema do fabricante.</li><li>Em casos de incompatibilidade entre cor e altura do bloco, nossa equipe entrará em contato para alinhamento da melhor alternativa.</li><li>As bibliotecas de implantes seguem padrões universais, porém podem apresentar variações de adaptação conforme o sistema, fresadora e parâmetros de usinagem.</li><li>Trabalhamos com o software Millbox, que permite ajustes finos de alívio e folga nas conexões. Esses parâmetros podem ser personalizados conforme a preferência do cliente.</li><li>A adaptação pode variar de acordo com a interpretação clínica e laboratorial. Por isso, realizamos ajustes progressivos com base no feedback, buscando alcançar o padrão ideal para cada cliente.</li></ul>'
+            }
+        };
+
+        function buildCadModalGalleryHtml() {
+            return cadModalGalleryImages.map(item =>
+                '<figure class="setor-setores-modal-gallery-item"><img src="' + item.primary + '" alt="' + item.alt.replace(/"/g, '&quot;') + '" loading="lazy"></figure>'
+            ).join('');
+        }
+
+        function buildUsinagemModalGalleryHtml() {
+            return usinagemModalGalleryImages.map(item =>
+                '<figure class="setor-setores-modal-gallery-item"><img src="' + item.primary + '" alt="' + item.alt.replace(/"/g, '&quot;') + '" loading="lazy"></figure>'
+            ).join('');
+        }
+
+        function openSetoresModal(key) {
+            const data = setoresModalContent[key];
+            if (!data || !setoresModal) return;
+            setoresModalTitle.textContent = data.title;
+            setoresModalHtml.innerHTML = data.html;
+            if (setoresModalWa) {
+                setoresModalWa.href = 'https://wa.me/5541999900867?text=' + encodeURIComponent(data.waText);
+            }
+            if (setoresModalPanel) {
+                setoresModalPanel.classList.toggle('setor-setores-modal-content--cad', key === 'cad' || key === 'usinagem');
+            }
+            if (setoresModalGallery) {
+                if (key === 'cad') {
+                    setoresModalGallery.innerHTML = buildCadModalGalleryHtml();
+                    setoresModalGallery.hidden = false;
+                } else if (key === 'usinagem') {
+                    setoresModalGallery.innerHTML = buildUsinagemModalGalleryHtml();
+                    setoresModalGallery.hidden = false;
+                } else {
+                    setoresModalGallery.innerHTML = '';
+                    setoresModalGallery.hidden = true;
+                }
+            }
+            setoresModal.classList.add('active');
+            setoresModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSetoresModal() {
+            if (!setoresModal) return;
+            setoresModal.classList.remove('active');
+            setoresModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            if (setoresModalPanel) setoresModalPanel.classList.remove('setor-setores-modal-content--cad');
+            if (setoresModalGallery) {
+                setoresModalGallery.innerHTML = '';
+                setoresModalGallery.hidden = true;
+            }
+        }
+
+        document.querySelectorAll('[data-setor-modal]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const key = btn.getAttribute('data-setor-modal');
+                if (key) openSetoresModal(key);
+            });
+        });
+
+        if (setoresModalClose) setoresModalClose.addEventListener('click', closeSetoresModal);
+        if (setoresModalOverlay) setoresModalOverlay.addEventListener('click', closeSetoresModal);
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            const href = anchor.getAttribute('href');
+            if (!href || href === '#') return;
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    const openKey = anchor.getAttribute('data-open-setor');
+                    window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                    if (openKey) {
+                        setTimeout(() => openSetoresModal(openKey), 520);
+                    }
+                }
+            });
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (setoresModal?.classList.contains('active')) closeSetoresModal();
+                else if (servicoModal?.classList.contains('active')) closeServicoModal();
+                else if (trabalhoModal?.classList.contains('active')) closeTrabalhoModal();
+            }
+        });
+    </script>
+</body>
+</html>
