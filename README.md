@@ -6,7 +6,7 @@ Site estático institucional do **MAYA Dental Center** (Laboratório de Prótese
 
 - HTML5 sem build
 - CSS dedicado (`styles.css`)
-- Conteúdo e galerias com imagens em pastas por setor (`Cad center/`, `Centro usinagem/`, etc.)
+- Imagens em `images/`: `brand/` (logo e fundo do hero), `laboratorio/` (galeria e trabalhos), `cad-center/`, `centro-usinagem/`, `outros/` (ficheiros de arquivo na raiz)
 
 ## Como abrir localmente
 
