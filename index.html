@@ -28,7 +28,7 @@
                     <li><a href="#laboratorio">Laboratório</a></li>
                     <li><a href="#cadcenter" data-open-setor="cad">CAD Center</a></li>
                     <li><a href="#usinagem" data-open-setor="usinagem">Central de Usinagem</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
                     <li><a href="#localizacao">Localização</a></li>
                 </ul>
                 <div class="nav-menu-cta">
@@ -465,7 +465,7 @@
 
         document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .scale-in').forEach(el => observer.observe(el));
 
-        const sections = ['laboratorio', 'catalogo', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'sobre', 'contato', 'localizacao'];
+        const sections = ['laboratorio', 'catalogo', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'contato', 'localizacao'];
         const navLinks = document.querySelectorAll('.nav-menu-list a[href^="#"]');
         function updateActiveNav() {
             const offset = 200;
@@ -477,7 +477,7 @@
                 if (top <= offset) current = id;
             }
             let activeId = current === 'contato' ? 'localizacao' : current;
-            if (['catalogo', 'galeria', 'trabalhos', 'servicos'].includes(current)) activeId = 'laboratorio';
+            if (['galeria', 'trabalhos', 'servicos'].includes(current)) activeId = 'laboratorio';
             navLinks.forEach(link => {
                 link.classList.toggle('active', activeId && link.getAttribute('href') === '#' + activeId);
             });
