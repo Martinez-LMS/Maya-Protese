@@ -26,8 +26,8 @@
                 </button>
                 <ul class="nav-menu-list">
                     <li><a href="#laboratorio">Laboratório</a></li>
-                    <li><a href="#usinagem" data-open-setor="usinagem">Central de Usinagem</a></li>
                     <li><a href="#cadcenter" data-open-setor="cad">CAD Center</a></li>
+                    <li><a href="#usinagem" data-open-setor="usinagem">Central de Usinagem</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#localizacao">Localização</a></li>
                 </ul>
@@ -67,6 +67,52 @@
                     <h2 class="section-title fade-in">Laboratório de Próteses</h2>
                     <p class="section-subtitle fade-in">Fornecemos próteses dentárias de alta precisão diretamente para dentistas. Materiais de primeira linha, tecnologia avançada e atendimento personalizado.</p>
                 </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalogo">
+            <div class="container">
+                <div class="setor-header">
+                    <span class="setor-badge">2026 / 2027</span>
+                    <h2 class="section-title fade-in">Catálogo de Serviços</h2>
+                    <p class="section-subtitle fade-in">Confira materiais, soluções e serviços do MAYA Dental Center. As páginas do catálogo passam automaticamente; pause o mouse para ler com calma.</p>
+                </div>
+                <article class="catalogo-card fade-in">
+                    <div class="catalogo-card-head">
+                        <span class="catalogo-card-badge">MAYA Dental Center</span>
+                        <h3 class="catalogo-card-title">Catálogo 2026–2027</h3>
+                        <p class="catalogo-card-teaser">Próteses, materiais e fluxo digital em um só lugar.</p>
+                    </div>
+                    <div class="catalogo-carousel">
+                        <button type="button" class="catalogo-btn catalogo-prev" aria-label="Página anterior">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <div class="catalogo-viewport" id="catalogoViewport">
+                            <div class="catalogo-track" id="catalogoTrack">
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-01.jpg" alt="Catálogo MAYA — página 1" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-02.jpg" alt="Catálogo MAYA — página 2" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-03.jpg" alt="Catálogo MAYA — página 3" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-04.jpg" alt="Catálogo MAYA — página 4" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-05.jpg" alt="Catálogo MAYA — página 5" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-06.jpg" alt="Catálogo MAYA — página 6" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-07.jpg" alt="Catálogo MAYA — página 7" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-08.jpg" alt="Catálogo MAYA — página 8" loading="lazy"></figure>
+                                <figure class="catalogo-slide"><img src="images/catalogo/pagina-09.jpg" alt="Catálogo MAYA — página 9" loading="lazy"></figure>
+                            </div>
+                        </div>
+                        <button type="button" class="catalogo-btn catalogo-next" aria-label="Próxima página">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                    <div class="catalogo-footer">
+                        <div class="catalogo-dots" id="catalogoDots" aria-label="Páginas do catálogo"></div>
+                        <p class="catalogo-page-label" id="catalogoPageLabel" aria-live="polite">Página 1 de 9</p>
+                    </div>
+                    <div class="catalogo-actions">
+                        <a href="Catalogo_Maya_Dental_Center_2026_2027_FINAL.pdf" class="btn btn-catalogo-pdf" target="_blank" rel="noopener">Abrir PDF completo</a>
+                        <a href="https://wa.me/5541999900867" class="btn btn-catalogo-wa" target="_blank" rel="noopener" data-wa-topic="o catálogo de serviços 2026/2027">Solicitar orçamento</a>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -419,7 +465,7 @@
 
         document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .scale-in').forEach(el => observer.observe(el));
 
-        const sections = ['laboratorio', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'sobre', 'contato', 'localizacao'];
+        const sections = ['laboratorio', 'catalogo', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'sobre', 'contato', 'localizacao'];
         const navLinks = document.querySelectorAll('.nav-menu-list a[href^="#"]');
         function updateActiveNav() {
             const offset = 200;
@@ -431,7 +477,7 @@
                 if (top <= offset) current = id;
             }
             let activeId = current === 'contato' ? 'localizacao' : current;
-            if (['galeria', 'trabalhos', 'servicos'].includes(current)) activeId = 'laboratorio';
+            if (['catalogo', 'galeria', 'trabalhos', 'servicos'].includes(current)) activeId = 'laboratorio';
             navLinks.forEach(link => {
                 link.classList.toggle('active', activeId && link.getAttribute('href') === '#' + activeId);
             });
@@ -714,6 +760,92 @@
                 else if (trabalhoModal?.classList.contains('active')) closeTrabalhoModal();
             }
         });
+
+        (function initCatalogoCarousel() {
+            const track = document.getElementById('catalogoTrack');
+            const viewport = document.getElementById('catalogoViewport');
+            const dotsRoot = document.getElementById('catalogoDots');
+            const pageLabel = document.getElementById('catalogoPageLabel');
+            const prevBtn = document.querySelector('.catalogo-prev');
+            const nextBtn = document.querySelector('.catalogo-next');
+            if (!track || !viewport) return;
+            const slides = track.querySelectorAll('.catalogo-slide');
+            const total = slides.length;
+            if (!total) return;
+            let index = 0;
+            let timer = null;
+            const AUTO_MS = 4500;
+
+            function update() {
+                track.style.transform = 'translateX(-' + (index * 100) + '%)';
+                if (pageLabel) pageLabel.textContent = 'Página ' + (index + 1) + ' de ' + total;
+                if (dotsRoot) {
+                    dotsRoot.querySelectorAll('.catalogo-dot').forEach(function (dot, i) {
+                        dot.classList.toggle('active', i === index);
+                        dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+                    });
+                }
+            }
+
+            if (dotsRoot) {
+                dotsRoot.innerHTML = '';
+                for (let i = 0; i < total; i++) {
+                    const dot = document.createElement('button');
+                    dot.type = 'button';
+                    dot.className = 'catalogo-dot' + (i === 0 ? ' active' : '');
+                    dot.setAttribute('aria-label', 'Ir para página ' + (i + 1));
+                    dot.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+                    dot.addEventListener('click', function () {
+                        index = i;
+                        update();
+                        restartAuto();
+                    });
+                    dotsRoot.appendChild(dot);
+                }
+            }
+
+            function go(delta) {
+                index = (index + delta + total) % total;
+                update();
+            }
+
+            function startAuto() {
+                stopAuto();
+                timer = setInterval(function () { go(1); }, AUTO_MS);
+            }
+
+            function stopAuto() {
+                if (timer) {
+                    clearInterval(timer);
+                    timer = null;
+                }
+            }
+
+            function restartAuto() {
+                stopAuto();
+                startAuto();
+            }
+
+            if (prevBtn) prevBtn.addEventListener('click', function () { go(-1); restartAuto(); });
+            if (nextBtn) nextBtn.addEventListener('click', function () { go(1); restartAuto(); });
+            viewport.addEventListener('mouseenter', stopAuto);
+            viewport.addEventListener('mouseleave', startAuto);
+            viewport.addEventListener('focusin', stopAuto);
+            viewport.addEventListener('focusout', startAuto);
+
+            let touchStartX = 0;
+            viewport.addEventListener('touchstart', function (e) { touchStartX = e.touches[0].clientX; }, { passive: true });
+            viewport.addEventListener('touchend', function (e) {
+                const diff = touchStartX - e.changedTouches[0].clientX;
+                if (Math.abs(diff) > 40) {
+                    go(diff > 0 ? 1 : -1);
+                    restartAuto();
+                }
+            }, { passive: true });
+
+            update();
+            startAuto();
+        })();
     </script>
 </body>
 </html>
