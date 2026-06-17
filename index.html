@@ -25,10 +25,10 @@
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
                 </button>
                 <ul class="nav-menu-list">
+                    <li><a href="#catalogo">Catálogo</a></li>
                     <li><a href="#laboratorio">Laboratório</a></li>
                     <li><a href="#cadcenter" data-open-setor="cad">CAD Center</a></li>
                     <li><a href="#usinagem" data-open-setor="usinagem">Central de Usinagem</a></li>
-                    <li><a href="#catalogo">Catálogo</a></li>
                     <li><a href="#localizacao">Localização</a></li>
                 </ul>
                 <div class="nav-menu-cta">
@@ -58,16 +58,6 @@
                 </div>
             </div>
             <div class="hero-overlay"></div>
-        </section>
-
-        <section id="laboratorio" class="setor-section">
-            <div class="container">
-                <div class="setor-header">
-                    <span class="setor-badge">Setor Principal</span>
-                    <h2 class="section-title fade-in">Laboratório de Próteses</h2>
-                    <p class="section-subtitle fade-in">Fornecemos próteses dentárias de alta precisão diretamente para dentistas. Materiais de primeira linha, tecnologia avançada e atendimento personalizado.</p>
-                </div>
-            </div>
         </section>
 
         <section id="catalogo" class="catalogo">
@@ -113,6 +103,16 @@
                         <a href="https://wa.me/5541999900867" class="btn btn-catalogo-wa" target="_blank" rel="noopener" data-wa-topic="o catálogo de serviços 2026/2027">Solicitar orçamento</a>
                     </div>
                 </article>
+            </div>
+        </section>
+
+        <section id="laboratorio" class="setor-section">
+            <div class="container">
+                <div class="setor-header">
+                    <span class="setor-badge">Setor Principal</span>
+                    <h2 class="section-title fade-in">Laboratório de Próteses</h2>
+                    <p class="section-subtitle fade-in">Fornecemos próteses dentárias de alta precisão diretamente para dentistas. Materiais de primeira linha, tecnologia avançada e atendimento personalizado.</p>
+                </div>
             </div>
         </section>
 
@@ -465,7 +465,7 @@
 
         document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .scale-in').forEach(el => observer.observe(el));
 
-        const sections = ['laboratorio', 'catalogo', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'contato', 'localizacao'];
+        const sections = ['catalogo', 'laboratorio', 'galeria', 'trabalhos', 'servicos', 'cadcenter', 'usinagem', 'contato', 'localizacao'];
         const navLinks = document.querySelectorAll('.nav-menu-list a[href^="#"]');
         function updateActiveNav() {
             const offset = 200;
